@@ -1,1 +1,357 @@
 
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sri Krishna C</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Inter', Arial, sans-serif;
+            color: #303743;
+            background: white;
+            font-size: 17px;
+            line-height: 1.65;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* Navigation */
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 14px 25px;
+            border-bottom: 1px solid #ddd;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.06);
+            background: white;
+        }
+
+        .name {
+            font-size: 21px;
+            font-weight: 400;
+            color: #60656b;
+        }
+
+        .menu {
+            display: flex;
+            gap: 28px;
+        }
+
+        .menu a {
+            text-decoration: none;
+            color: #60656b;
+            font-size: 19px;
+        }
+
+        .menu a:hover,
+        .menu a.active {
+            color: #219653;
+        }
+
+        /* Main content */
+
+        main {
+            max-width: 1650px;
+            margin: auto;
+            padding: 65px 45px;
+        }
+
+        .intro {
+            display: grid;
+            grid-template-columns: 280px 1fr;
+            gap: 70px;
+            align-items: start;
+        }
+
+        .profile {
+            width: 100%;
+            aspect-ratio: 5 / 7;
+            object-fit: cover;
+            border-radius: 32px;
+        }
+
+        h1 {
+            font-size: 34px;
+            color: #111;
+            margin: 0 0 24px;
+            line-height: 1.3;
+        }
+
+        h2 {
+            font-size: 25px;
+            font-weight: 700;
+            color: #28313c;
+        }
+
+        p {
+            margin: 0 0 18px;
+        }
+
+        a {
+            color: #181818;
+            text-underline-offset: 3px;
+        }
+
+        a:hover {
+            color: #219653;
+        }
+
+        .email {
+            margin-top: 24px;
+        }
+
+        .email span {
+            font-family: monospace;
+        }
+
+        /* Social links */
+
+        .socials {
+            display: flex;
+            justify-content: center;
+            gap: 14px;
+            margin-top: 20px;
+        }
+
+        .socials a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 44px;
+            height: 44px;
+            border: 1px solid #e0e3e6;
+            border-radius: 50%;
+            text-decoration: none;
+            background: #fafbfc;
+            color: #202833;
+            font-size: 19px;
+            transition: 0.2s;
+        }
+
+        .socials a:hover {
+            color: #219653;
+            border-color: #219653;
+        }
+
+        /* News */
+
+        section {
+            margin-top: 60px;
+            scroll-margin-top: 30px;
+        }
+
+        ul {
+            padding-left: 28px;
+        }
+
+        li {
+            margin-bottom: 7px;
+        }
+
+        .date {
+            font-style: italic;
+        }
+
+        /* Mobile layout */
+
+        @media (max-width: 800px) {
+            nav {
+                flex-direction: column;
+                gap: 12px;
+            }
+
+            .menu {
+                gap: 20px;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .menu a {
+                font-size: 16px;
+            }
+
+            main {
+                padding: 35px 24px;
+            }
+
+            .intro {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+
+            .profile {
+                width: 210px;
+                margin: auto;
+            }
+
+            h1 {
+                font-size: 29px;
+            }
+
+            body {
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+
+<body id="home">
+
+    <nav>
+        <div class="name">SRI KRISHNA C</div>
+
+        <div class="menu">
+            <a href="#home" class="active">Home</a>
+            <a href="#projects">Projects</a>
+            <a href="#writing">Writing</a>
+            <a href="#cv">CV</a>
+        </div>
+    </nav>
+
+    <main>
+
+        <div class="intro">
+
+            <img class="profile"
+                 src="https://github.com/qwerty250894.png?size=600"
+                 alt="Sri Krishna C">
+
+            <div>
+
+                <h1>Hi there! I'm Sri Krishna.</h1>
+
+                <p>
+                    I'm a data scientist with nearly a decade of experience
+                    in product analytics, experimentation, and machine learning.
+                    I'm currently pursuing a master's degree in Statistics at
+                    <a href="https://statistics.berkeley.edu/">UC Berkeley</a>.
+                </p>
+
+                <p>
+                    At <a href="https://www.google.com/">Google</a>,
+                    I've worked on improving the shopping experience on
+                    Google Search, understanding user feedback for Google
+                    Assistant, and developing measurement strategies for
+                    product and design teams.
+                </p>
+
+                <p>
+                    My interests lie at the intersection of
+                    <em>causal inference, experimentation, and product
+                    decision-making</em>. I'm particularly interested in
+                    understanding how we can use observational and
+                    experimental data to make better product decisions.
+                </p>
+
+                <p>
+                    Previously, I worked at Udaan, Soroco, and Mu Sigma.
+                    I received my bachelor's degree in Computer Science
+                    and Engineering from the National Institute of
+                    Technology, Puducherry.
+                </p>
+
+                <p class="email">
+                    Email: <span>cskrish[at]berkeley[dot]edu</span>
+                </p>
+
+                <div class="socials">
+
+                    <a href="https://github.com/qwerty250894"
+                       aria-label="GitHub">
+                        <i class="fa-brands fa-github"></i>
+                    </a>
+
+                    <a href="mailto:cskrish@berkeley.edu"
+                       aria-label="Email">
+                        <i class="fa-regular fa-envelope"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <section id="news">
+
+            <h2>News</h2>
+
+            <ul>
+                <li>
+                    <span class="date">December 2026:</span>
+                    Completed my first semester of graduate studies
+                    in Statistics at UC Berkeley.
+                </li>
+
+                <li>
+                    <span class="date">August 2026:</span>
+                    Started my master's degree in Statistics
+                    at UC Berkeley.
+                </li>
+
+                <li>
+                    <span class="date">January 2022:</span>
+                    Joined Google as a Senior Product Data Scientist.
+                </li>
+            </ul>
+
+        </section>
+
+        <section id="projects">
+
+            <h2>Selected Projects</h2>
+
+            <p>
+                <strong>Distinguishing AI-generated and human-written text</strong>
+                <br>
+                Built a neural network classifier using TF-IDF features
+                and compared optimization algorithms, learning rates,
+                and computational performance.
+            </p>
+
+        </section>
+
+        <section id="writing">
+
+            <h2>Writing</h2>
+
+            <p>
+                Notes on statistics, causal inference, and product
+                experimentation coming soon.
+            </p>
+
+        </section>
+
+        <section id="cv">
+
+            <h2>CV</h2>
+
+            <p>
+                Please <a href="mailto:cskrish@berkeley.edu">email me</a>
+                for my latest résumé.
+            </p>
+
+        </section>
+
+    </main>
+
+</body>
+</html>
